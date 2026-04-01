@@ -58,10 +58,10 @@ sudo dnf install python3
 
 ## How to restore from backup? / 如何从备份恢复？
 
-Backups are stored in `~/.claude-shield-backups/` (Linux/macOS) or `%USERPROFILE%\.claude-shield-backups\` (Windows). Each backup is timestamped. To restore:
+Backups are stored in `~/.claude-shield-backups/` (Linux) or `%USERPROFILE%\.claude-shield-backups\` (Windows). Each backup is timestamped. To restore:
 
 ```bash
-# Linux/macOS
+# Linux
 cp -r ~/.claude-shield-backups/<timestamp>/CLAUDE.md ~/.claude/
 cp -r ~/.claude-shield-backups/<timestamp>/settings.json ~/.claude/
 

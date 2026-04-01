@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================================
-# CC-Privacy-Shield - Installer for Linux/macOS
+# CC-Privacy-Shield - Installer for Linux
 # ============================================================================
 
 set -euo pipefail

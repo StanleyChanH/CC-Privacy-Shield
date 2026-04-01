@@ -1,9 +1,13 @@
+<div align="center">
+  <img src="banner.png" alt="CC-Privacy-Shield" width="720">
+</div>
+
 # CC-Privacy-Shield
 
 > Claude Code 追踪数据清除工具 —— 交互式分级清除、中英双语支持、模拟运行模式。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform: Linux | macOS | Windows](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-blue.svg)]()
+[![Platform: Linux | Windows](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-blue.svg)]()
 [![Shell: Bash & PowerShell](https://img.shields.io/badge/Shell-Bash%20%26%20PowerShell-green.svg)]()
 
 ## 为什么需要这个工具？
@@ -22,11 +26,11 @@ Claude Code 会收集追踪数据，包括设备 ID、使用分析、会话历�
 - **自动备份** — 破坏性操作前自动备份配置
 - **状态检查** — 查看追踪数据的存在情况和大小
 - **自动清理** — 设置每日定时清理（cron/任务计划程序）
-- **跨平台** — Bash（Linux/macOS）+ PowerShell（Windows）
+- **跨平台** — Bash（Linux）+ PowerShell（Windows）
 
 ## 快速开始
 
-### Linux / macOS
+### Linux
 
 ```bash
 # 一键运行

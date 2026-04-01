@@ -1,9 +1,13 @@
+<div align="center">
+  <img src="banner.png" alt="CC-Privacy-Shield" width="720">
+</div>
+
 # CC-Privacy-Shield
 
 > A privacy tool to clear Claude Code tracking data with interactive tiered cleanup, bilingual support (EN/CN), and dry-run mode.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform: Linux | macOS | Windows](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-blue.svg)]()
+[![Platform: Linux | Windows](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-blue.svg)]()
 [![Shell: Bash & PowerShell](https://img.shields.io/badge/Shell-Bash%20%26%20PowerShell-green.svg)]()
 
 ## Why?
@@ -22,11 +26,11 @@ Claude Code collects tracking data including device IDs, usage analytics, sessio
 - **Auto-backup** - configs backed up before destructive operations
 - **Status check** - see exactly what tracking data exists and its size
 - **Auto-cleanup** - set up daily scheduled cleanup (cron/Task Scheduler)
-- **Cross-platform** - Bash (Linux/macOS) + PowerShell (Windows)
+- **Cross-platform** - Bash (Linux) + PowerShell (Windows)
 
 ## Quick Start
 
-### Linux / macOS
+### Linux
 
 ```bash
 # One-line install
